@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HELIX — Counter-Strike 2 Team</title>
+<meta name="description" content="HELIX — киберспортивная команда по Counter-Strike 2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  ВСЕ ССЫЛКИ (Discord, TikTok, Discord академии) вписываются в ОДНОМ месте —
+  в начале файла script.js, в объекте LINKS. Здесь ничего менять не нужно.
+-->
+<header class="nav" id="nav">
+  <a class="wordmark" href="#home">HELIX</a>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">Меню</button>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#roster">Roster</a><a href="#news">News</a>
+    <a href="#matches">Matches</a><a href="#recruit">Recruit</a>
+    <a class="pill" href="#community">Discord</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="radar" aria-hidden="true"></div>
+  <div class="hero-text">
+    <p class="tag">Counter-Strike 2</p>
+    <h1>BUILT TO EVOLVE.<br>READY TO COMPETE.</h1>
+    <p class="lead">HELIX — киберспортивная команда по Counter-Strike 2. Мы объединяем игроков, развиваем командную игру и стремимся становиться лучше с каждым матчем.</p>
+    <div class="actions">
+      <a class="btn" href="#recruit">JOIN THE TEAM</a>
+      <a class="btn ghost" href="#community">OUR COMMUNITY</a>
+    </div>
+  </div>
+  <canvas id="emblem" width="420" height="560" aria-label="Эмблема HELIX — вращающаяся спираль"></canvas>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-main reveal">
+    <h2>MORE THAN<br>JUST A TEAM.</h2>
+    <p>HELIX — это объединение игроков, которых связывает интерес к Counter-Strike 2 и стремление к развитию. Мы верим, что результат строится не только на индивидуальном мастерстве, но и на взаимодействии, дисциплине и взаимном доверии.</p>
+    <p>Наша цель — создать команду, в которой каждый участник может совершенствовать свои навыки, получать соревновательный опыт и становиться частью общего развития.</p>
+  </div>
+  <ul class="pillars reveal">
+    <li><b>Развитие</b><span>Каждый раунд — новая возможность стать лучше.</span></li>
+    <li><b>Дисциплина</b><span>Командная игра строится на порядке и доверии.</span></li>
+    <li><b>Взаимодействие</b><span>Результат рождается из общей работы, а не из одиночных действий.</span></li>
+  </ul>
+</section>
+
+<!-- ROSTER -->
+<section class="roster" id="roster">
+  <h2 class="reveal">MEET THE ROSTER.</h2>
+  <p class="note">Состав редактируется в script.js (массив ROSTER).</p>
+  <div class="roster-grid" id="rosterGrid"></div>
+</section>
+
+<!-- NEWS -->
+<section class="news" id="news">
+  <h2 class="reveal">LATEST UPDATES.</h2>
+  <p class="note">Все записи ниже — демонстрационные примеры, а не реальные новости. Редактируются в script.js (массив NEWS).</p>
+  <div class="news-grid" id="newsGrid"></div>
+</section>
+
+<!-- MATCH CENTER -->
+<section class="matches" id="matches">
+  <h2 class="reveal">THE COMPETITION<br>NEVER STOPS.</h2>
+  <p class="note">Данные ниже — примеры. Редактируются в script.js (массив MATCHES).</p>
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-tab="upcoming" role="tab">Предстоящие</button>
+    <button class="tab" data-tab="finished" role="tab">Завершённые</button>
+  </div>
+  <div class="match-list" id="matchList"></div>
+</section>
+
+<!-- RECRUITMENT -->
+<section class="recruit" id="recruit">
+  <div class="recruit-intro reveal">
+    <h2>YOUR NEXT STEP<br>STARTS HERE.</h2>
+    <p>Мы всегда заинтересованы в поиске мотивированных игроков, готовых развиваться, работать в команде и совершенствовать свою игру. Если ты разделяешь наши принципы и хочешь стать частью HELIX, присоединяйся к нашему сообществу.</p>
+    <div class="actions">
+      <!-- Кнопка заявки ведёт в Discord команды (ссылка задаётся в LINKS.discord) -->
+      <a class="btn" href="#" data-link="discord">ПОДАТЬ ЗАЯВКУ В DISCORD</a>
+      <a class="btn ghost" href="#" data-link="academy">DISCORD АКАДЕМИИ</a>
+    </div>
+  </div>
+  <div class="recruit-cols reveal">
+    <div>
+      <h3>Требования</h3>
+      <!-- Впиши свои требования. Ранг/ELO/часы не придуманы специально. -->
+      <ul>
+        <li>Кол-во часов: от 50 до 500, мы берём в академию всех!</li>
+        <li>Возможность обратной связи, нам важно знать всё ли у вас получаеться</li>
+        <li>Рабочий микрофон</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Как проходит отбор</h3>
+      <!-- Измени шаги под свой процесс -->
+      <ol>
+        <li>Заходишь в Discord и знакомишься с командой.</li>
+        <li>Пишешь заявку которую тебе скинут</li>
+        <li>Ждёшь пока тебе ответят</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="community" id="community">
+  <h2 class="reveal">BE PART OF HELIX.</h2>
+  <p class="reveal">HELIX — это не только команда, но и сообщество людей, объединённых Counter-Strike 2. Здесь можно следить за новостями, общаться, находить игроков и быть ближе к жизни команды.</p>
+  <a class="btn big" href="#" data-link="discord">JOIN OUR DISCORD</a>
+  <div class="mini-links">
+    <a href="#" data-link="tiktok">TikTok</a>
+    <a href="#" data-link="academy">Discord академии</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <a class="wordmark" href="#home">HELIX</a>
+    <p>Counter-Strike 2 Team</p>
+  </div>
+  <div>
+    <h4>Навигация</h4>
+    <a href="#about">About</a><a href="#roster">Roster</a><a href="#news">News</a><a href="#matches">Matches</a><a href="#recruit">Recruit</a>
+  </div>
+  <div>
+    <h4>Соцсети</h4>
+    <a href="#" data-link="discord">Discord</a>
+    <a href="#" data-link="tiktok">TikTok</a>
+    <a href="#" data-link="academy">Discord академии</a>
+  </div>
+  <div>
+    <h4>Контакты</h4>
+    <!-- Замени заглушки на реальные данные -->
+    <span>E-mail: remb6080@gmail.com </span>
+    <span>Менеджер: nox_dudetwink_12130 </span>
+  </div>
+  <p class="copy">© <span id="year">2026</span> HELIX. Все права защищены.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
