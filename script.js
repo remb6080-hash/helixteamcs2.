@@ -3,9 +3,9 @@
    Пока значение пустое "", при клике появится подсказка.
    ===================================================================== */
 const LINKS = {
-  discord: "",  // Discord сервер команды, например: "https://discord.gg/xxxxxxx"
+  discord: "https://discord.gg/AsbZSMbuA",  // Discord сервер команды, например: "https://discord.gg/xxxxxxx"
   tiktok:  "https://www.tiktok.com/@helix.teamcs2",  // TikTok, например: "https://www.tiktok.com/@твой_ник"
-  academy: "",  // Discord сервер академии, например: "https://discord.gg/yyyyyyy"
+  academy: "https://helix-academy.vercel.app/",  // Discord сервер академии, например: "https://discord.gg/yyyyyyy"
 };
 
 /* =====================================================================
